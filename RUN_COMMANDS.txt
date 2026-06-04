@@ -1,0 +1,3 @@
+dotnet restore Tests/ECommerceApp.Tests.csproj
+dotnet test Tests/ECommerceApp.Tests.csproj
+dotnet run --project ECommerceApp.csproj
